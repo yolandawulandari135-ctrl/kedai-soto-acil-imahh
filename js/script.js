@@ -17,7 +17,7 @@ function formatRupiah(angka) {
 const formPesan = document.getElementById("formPesan");
 
 if (formPesan) {
-    const menu = document.getElementById("menu");
+    const menu = document.getElementById("pilihMenu");
     const jumlah = document.getElementById("jumlah");
     const total = document.getElementById("total");
     const error = document.getElementById("pesanError");
