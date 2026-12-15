@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontak - Kedai Soto Acil Imah - 2510020110</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="navbar">
+    <a href="index.html" class="logo">Kedai Soto <span>Acil Imah</span></a>
+
+    <button class="hamburger" id="hamburger" type="button"
+            aria-label="Buka menu navigasi" aria-expanded="false">☰</button>
+
+    <nav>
+        <ul class="menu" id="menu">
+            <li><a href="index.html" >Beranda</a></li>
+            <li><a href="produk.html" >Produk</a></li>
+            <li><a href="pesan.html" >Pesan</a></li>
+            <li><a href="tentang.html" >Tentang</a></li>
+            <li><a href="kontak.html" class="aktif">Kontak</a></li>
+        </ul>
+    </nav>
+</header>
+<main class="kontainer">
+    <section>
+        <h2 class="judul-bagian">Lokasi Cabang</h2>
+        <div class="tabel-container">
+            <table class="tabel-produk">
+                <caption>Daftar Lokasi Kedai Soto Acil Imah</caption>
+                <thead><tr><th>Wilayah</th><th>Nama Cabang</th><th>Alamat</th><th>Jam Buka</th><th>Telepon</th></tr></thead>
+                <tbody>
+                    <tr><td rowspan="3">Banjarmasin</td><td>Cabang Utama</td><td>Jl. Adhyaksa No. 2</td><td>08.00 - 21.00</td><td>6285652200751</td></tr>
+                    <tr><td>Cabang Kedua</td><td>Jl. Sungai Jingah</td><td>08.00 - 21.00</td><td>6285652200751</td></tr>
+                    <tr><td>Cabang Ketiga</td><td>Jl. Kuin</td><td>08.00 - 21.00</td><td>6285652200751</td></tr>
+                </tbody>
+                <tfoot><tr><td colspan="5">Silakan hubungi kedai untuk informasi lebih lanjut mengenai lokasi dan pemesanan.</td></tr></tfoot>
+            </table>
+        </div>
+    </section>
+
+    <section>
+        <h2 class="judul-bagian">Kritik dan Saran</h2>
+        <p class="pengantar-form">Kami sangat menghargai pendapat Anda. Silakan isi formulir berikut untuk membantu meningkatkan pelayanan Kedai Soto Acil Imah.</p>
+        <form class="form-pesan" id="formKontak" action="#" method="post">
+            <fieldset>
+                <legend>Formulir Kritik dan Saran</legend>
+                <label for="namaKontak">Nama Lengkap:</label>
+                <input type="text" id="namaKontak" name="nama" placeholder="Masukkan nama Anda" required>
+
+                <label for="emailKontak">Alamat Email:</label>
+                <input type="email" id="emailKontak" name="email" placeholder="nama@email.com" required>
+
+                <label for="kategori">Kategori Masukan:</label>
+                <select id="kategori" name="kategori" required>
+                    <option value="">-- Pilih Kategori --</option>
+                    <option value="Makanan">Kualitas Makanan</option>
+                    <option value="Pelayanan">Pelayanan</option>
+                    <option value="Harga">Harga Menu</option>
+                    <option value="Fasilitas">Fasilitas Kedai</option>
+                    <option value="Lainnya">Lainnya</option>
+                </select>
+
+                <label>Penilaian Pelayanan:</label>
+                <div class="pilihan">
+                    <label><input type="radio" name="penilaian" value="1" required> 1</label>
+                    <label><input type="radio" name="penilaian" value="2"> 2</label>
+                    <label><input type="radio" name="penilaian" value="3"> 3</label>
+                    <label><input type="radio" name="penilaian" value="4"> 4</label>
+                    <label><input type="radio" name="penilaian" value="5"> 5</label>
+                </div>
+
+                <label for="saran">Kritik dan Saran:</label>
+                <textarea id="saran" name="saran" rows="5" placeholder="Tuliskan kritik dan saran Anda..." required></textarea>
+
+                <div class="pilihan">
+                    <label><input type="checkbox" id="persetujuan" name="persetujuan" value="Ya" required> Saya bersedia dihubungi kembali.</label>
+                </div>
+                <p id="kontakError" class="error" role="alert"></p>
+                <button type="submit">Kirim Masukan</button>
+                <button type="reset" class="reset">Ulangi</button>
+            </fieldset>
+        </form>
+    </section>
+</main>
+<footer class="footer">
+    <p>Jl. Adhyaksa No. 2, Banjarmasin</p>
+    <p>Yolanda Wulandari | NPM 2510020110</p>
+    <p>&copy; 2026 Kedai Soto Acil Imah</p>
+</footer>
+
+<button id="keAtas" class="ke-atas" type="button" aria-label="Kembali ke atas">↑</button>
+<script src="js/script.js"></script>
+</body>
+</html>

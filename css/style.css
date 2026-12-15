@@ -1,0 +1,176 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root {
+    --utama: #c62828;
+    --aksen: #ffe2a5;
+    --latar: #fff8ed;
+    --teks: #4b260e;
+}
+
+html { scroll-behavior: smooth; }
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--latar);
+    color: var(--teks);
+    line-height: 1.6;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 8%;
+    background-color: var(--utama);
+    position: relative;
+}
+.logo { font-size: 24px; font-weight: bold; color: white; text-decoration: none; }
+.logo span { color: var(--aksen); }
+.menu { display: flex; gap: 12px; list-style: none; }
+.menu a {
+    color: white; text-decoration: none; font-weight: bold;
+    padding: 8px 12px; border-radius: 20px; transition: .3s;
+}
+.menu a:hover, .menu a.aktif { background-color: var(--aksen); color: var(--utama); }
+.hamburger {
+    display: none; font-size: 28px; background: none; border: 0;
+    color: white; cursor: pointer; padding: 3px 8px;
+}
+
+.hero {
+    text-align: center; padding: 100px 8%;
+    background: linear-gradient(rgba(0,0,0,.35), rgba(0,0,0,.35)),
+        url("../img/kedai soto acil imah.png") center/cover;
+    color: white;
+}
+.hero h1 { font-size: 38px; margin-bottom: 15px; }
+.hero p { font-size: 18px; }
+.tombol {
+    display: inline-block; margin-top: 20px; padding: 12px 25px;
+    background-color: var(--utama); color: white; font-weight: bold;
+    text-decoration: none; border-radius: 6px; transition: .3s;
+}
+.tombol:hover, .form-pesan button:hover { background-color: #8e1717; }
+
+.kontainer { max-width: 1100px; margin: 35px auto; padding: 25px; }
+.judul-bagian { color: var(--utama); text-align: center; margin-bottom: 25px; }
+
+.daftar-kartu {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+.kartu {
+    background: white; padding: 18px; border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,.10); transition: transform .3s;
+}
+.kartu:hover { transform: translateY(-6px); }
+.kartu img { width: 100%; height: 200px; object-fit: cover; border-radius: 8px; }
+.kartu h3 { color: var(--utama); margin: 12px 0; }
+.harga { color: var(--utama); font-weight: bold; margin-top: 10px; }
+
+.keunggulan { list-style: none; padding: 0; }
+.keunggulan li {
+    background: white; border-left: 4px solid var(--aksen);
+    padding: 8px; margin-bottom: 8px; border-radius: 4px;
+}
+
+.tabel-container {
+    overflow-x: auto; background: white; padding: 15px;
+    border-radius: 10px; box-shadow: 0 3px 12px rgba(0,0,0,.08);
+}
+.tabel-produk { width: 100%; border-collapse: collapse; background: white; }
+.tabel-produk caption { font-size: 20px; font-weight: bold; color: var(--utama); padding: 15px; }
+.tabel-produk th { background: var(--utama); color: white; padding: 12px; }
+.tabel-produk td { padding: 12px; border: 1px solid #ddd; text-align: center; }
+.tabel-produk tbody tr:nth-child(even) { background: #fff1df; }
+.tabel-produk img { width: 110px; height: 85px; object-fit: cover; border-radius: 8px; }
+.tabel-produk tfoot { background: #f2dfc6; font-weight: bold; }
+.aksi { text-align: center; }
+
+.form-pesan {
+    max-width: 680px; margin: 0 auto; background: white; padding: 25px;
+    border-radius: 12px; box-shadow: 0 3px 12px rgba(0,0,0,.08);
+}
+.form-pesan fieldset {
+    border: 1px solid #c69a72; border-radius: 8px;
+    padding: 18px; margin-bottom: 20px;
+}
+.form-pesan legend { color: var(--utama); font-weight: bold; padding: 0 8px; }
+.form-pesan label { display: block; margin: 12px 0 7px; font-weight: bold; }
+.form-pesan input[type="text"], .form-pesan input[type="tel"],
+.form-pesan input[type="email"], .form-pesan input[type="number"],
+.form-pesan input[type="date"], .form-pesan select, .form-pesan textarea {
+    width: 100%; padding: 11px; border: 1px solid #c69a72;
+    border-radius: 6px; font-family: inherit; font-size: 15px;
+}
+.form-pesan input[type="radio"], .form-pesan input[type="checkbox"] {
+    width: auto; margin-right: 6px;
+}
+.form-pesan .pilihan { margin-top: 10px; }
+.form-pesan .pilihan label { display: inline-block; font-weight: normal; margin: 8px 12px 8px 0; }
+.form-pesan textarea { resize: vertical; }
+.form-pesan input:focus, .form-pesan select:focus, .form-pesan textarea:focus {
+    outline: none; border: 2px solid var(--utama);
+    box-shadow: 0 0 5px rgba(198,40,40,.2);
+}
+.form-pesan button {
+    padding: 12px 25px; border: none; border-radius: 6px;
+    background: var(--utama); color: white; font-size: 15px;
+    cursor: pointer; margin: 8px 8px 0 0;
+}
+.form-pesan .reset { background: #777; }
+.total { font-size: 20px; font-weight: bold; color: var(--utama); margin: 8px 0 12px; }
+.error { color: #c62828; margin: 8px 0; font-size: 14px; }
+.ringkasan {
+    display: none; max-width: 680px; margin: 24px auto 0; padding: 20px;
+    background: #e8f5e9; border-left: 6px solid #43a047; border-radius: 8px;
+}
+.ringkasan p { margin: 6px 0; }
+.pengantar-form { max-width: 680px; margin: 0 auto 20px; }
+.tentang-kartu {
+    max-width: 760px; margin: auto; padding: 25px;
+    background: white; border-radius: 12px; box-shadow: 0 3px 12px rgba(0,0,0,.08);
+}
+.tentang-kartu p { margin-bottom: 12px; }
+
+.footer {
+    background: var(--utama); color: var(--aksen); text-align: center;
+    padding: 25px; line-height: 1.8; margin-top: 30px;
+}
+.ke-atas {
+    display: none; position: fixed; right: 22px; bottom: 22px;
+    width: 44px; height: 44px; border: 0; border-radius: 50%;
+    background: var(--utama); color: white; font-size: 24px;
+    cursor: pointer; box-shadow: 0 3px 10px rgba(0,0,0,.2);
+}
+
+/* Tablet: 2 kolom */
+@media (max-width: 900px) {
+    .daftar-kartu { grid-template-columns: repeat(2, 1fr); }
+    .hero h1 { font-size: 32px; }
+}
+
+/* Ponsel: 1 kolom dan navigasi hamburger */
+@media (max-width: 600px) {
+    .navbar { flex-wrap: wrap; gap: 12px; padding: 15px 6%; }
+    .logo { font-size: 21px; }
+    .hamburger { display: block; }
+    .navbar nav { width: 100%; }
+    .menu {
+        display: none; flex-direction: column; gap: 8px;
+        margin-top: 8px; padding: 10px 0;
+    }
+    .menu.tampil { display: flex; }
+    .menu a { display: block; }
+    .daftar-kartu { grid-template-columns: 1fr; }
+    .hero { padding: 65px 20px; }
+    .hero h1 { font-size: 27px; }
+    .kontainer { padding: 15px; }
+    .form-pesan { padding: 15px; }
+    .tabel-produk th, .tabel-produk td { padding: 8px; font-size: 13px; }
+}
+
+/* Latihan 4.1: layar lebar minimal 1200px menjadi 4 kolom */
+@media (min-width: 1200px) {
+    .daftar-kartu { grid-template-columns: repeat(4, 1fr); }
+}
